@@ -1,0 +1,1 @@
+INSERT INTO menu_items ()
